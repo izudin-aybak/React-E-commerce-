@@ -1,5 +1,5 @@
 import Footer from "../components/Footer";
-import products from "../data/products";
+import products from "../data/Products";
 
 function Home() {
   return (
