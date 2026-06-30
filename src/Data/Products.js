@@ -1,6 +1,6 @@
 // src/data/products.js
 
-const products = [
+const product = [
   {
     id: 1,
     name: "iPhone 16 Pro",
@@ -76,4 +76,4 @@ const products = [
 }
 ];
 
-export default products;
+export default product;
